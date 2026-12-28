@@ -12,7 +12,15 @@ Turn a menu into a private draft of a pickup ordering website for a restaurant i
 
 [Watch the illustrated walkthrough from menu to order acceptance with GastroSprint Seller](media/walkthrough.mp4) · Fictional café, no customer data. Download the MP4 if your viewer does not play it inline.
 
-## Try it with a menu
+## Private menu previews outside Germany
+
+Preview a menu for Austria, France, Ireland or Spain (EUR), Switzerland (CHF), the United Kingdom (GBP), the United States (USD), Canada (CAD) or Australia (AUD). The interface supports English, German, French and Spanish. The restaurant’s own text and prices stay as supplied. No currency conversion takes place.
+
+> I run a café in Geneva, Switzerland. Preview a cappuccino for CHF 4.50 with oat milk for an additional CHF 0.50. Show me what you’ll send and ask for approval first.
+
+Anyone with the private link can view the menu for **one hour**. Keep it private and retain the original link to reopen it. International previews cannot be registered, published or used for orders or payments.
+
+## Try a German pickup shop
 
 1. Connect the [hosted server](clients/endpoint.txt) using Streamable HTTP. No API key, account or local server is required for a draft.
 2. Paste the menu or attach a PDF or photo if your assistant can read it. Check the extracted dishes, sizes, extras and prices. Approve sending the structured details only when you are ready.
@@ -49,7 +57,7 @@ https://app.gastrosprint.de/api/mcp
 | [Copilot CLI](https://docs.github.com/en/copilot/how-tos/copilot-cli/customize-copilot/add-mcp-servers) | [~/.copilot/mcp-config.json](clients/copilot.json) |
 | [VS Code](https://code.visualstudio.com/docs/agents/reference/mcp-configuration) | [Editor .vscode/mcp.json](clients/vscode.json) or [native Copilot configuration](clients/copilot.json) if your harness uses mcpServers |
 
-Pick one method per client. Merge the GastroSprint entry into your settings and keep other servers. Reconnect and verify that `prepare_restaurant_shop` appears. For ChatGPT, see the [separate connection instructions](https://gastrosprint.de/en/pricing/#abholung). Availability depends on your workspace.
+Pick one method per client. Merge the GastroSprint entry into your settings and keep other servers. Reconnect and check for `prepare_restaurant_shop` and `preview_international_menu`. If your client restricts tools, add the preview tool to the GastroSprint entry and refresh the tool list. For ChatGPT, see the [separate connection instructions](https://gastrosprint.de/en/pricing/#abholung). Availability depends on your workspace.
 
 ### Command line alternatives
 
@@ -72,7 +80,9 @@ gemini mcp add --transport http gastrosprint https://app.gastrosprint.de/api/mcp
 
 The optional [GastroSprint menu skill](skills/gastrosprint-menu/SKILL.md) helps resolve ambiguous prices and request consent. Copy the entire `gastrosprint-menu` directory into a trusted project's `.agents/skills/` for [Codex](https://developers.openai.com/codex/skills/) or [Gemini CLI](https://geminicli.com/docs/cli/skills/), or `.claude/skills/` for [Claude Code](https://code.claude.com/docs/en/skills). Connect the MCP server separately.
 
-The public endpoint exposes one tool, `prepare_restaurant_shop`. Discover its input schema using `tools/list`. Compare the [sample input](examples/menu.md) with the [tool arguments](examples/arguments.json). Prices are integer euro cents. Sizes use full prices, extras use surcharges. The [registry manifest](server.json) describes the hosted service.
+Use `tools/list` to check the available tools and their input schemas. For an international preview, call `preview_international_menu` with the confirmed `country`, `currency`, `menu` and `profile`. Include `profile.region` (empty if unknown) and set `profile.zones` to an empty array. Use integer hundredths of the confirmed currency. Skip image attachments.
+
+For Germany in EUR, use `prepare_restaurant_shop`. Compare the [sample input](examples/menu.md) with the [tool arguments](examples/arguments.json). Prices are integer euro cents. Sizes use full prices, extras use surcharges. The [registry manifest](server.json) describes the hosted service.
 
 ## What happens to your data?
 

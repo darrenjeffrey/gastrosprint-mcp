@@ -4,7 +4,8 @@
       "type": "http",
       "url": "https://app.gastrosprint.de/api/mcp",
       "tools": [
-        "prepare_restaurant_shop"
+        "prepare_restaurant_shop",
+        "preview_international_menu"
       ]
     }
   }

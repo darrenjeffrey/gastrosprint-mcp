@@ -12,7 +12,15 @@ Erstelle aus deiner Speisekarte einen privaten Entwurf für einen Bestellshop zu
 
 [Vom Menü bis zur Bestellannahme mit GastroSprint Seller (Video auf Englisch)](media/walkthrough.mp4) mit einem fiktiven Café. Falls die Vorschau fehlt, lade die MP4-Datei herunter.
 
-## In drei Schritten zum Entwurf
+## Private Speisekarte außerhalb Deutschlands
+
+Du kannst eine Karte für Österreich, Frankreich, Irland und Spanien (EUR), die Schweiz (CHF), das Vereinigte Königreich (GBP), die USA (USD), Kanada (CAD) und Australien (AUD) prüfen. Die Vorschau erkennt deine Browsersprache. Du kannst zwischen Deutsch, Englisch, Französisch und Spanisch wechseln. Deine Texte und Preise bleiben im Original.
+
+> Mein Café ist in Zürich. Zeig mir eine Vorschau mit einem Cappuccino für 4,50 CHF und Haferdrink für 0,50 CHF Aufpreis. Frag mich vor der Übertragung.
+
+Wer den Link hat, kann die Speisekarte **eine Stunde lang** ansehen. Bewahre ihn vertraulich auf und nutze zum erneuten Öffnen den ursprünglichen Link. Registrierung, Veröffentlichung, Bestellungen und Zahlungen sind in dieser Vorschau gesperrt.
+
+## In drei Schritten zum deutschen Abholshop
 
 1. Verbinde deinen Assistenten über die [Preisseite](https://gastrosprint.de/preise/#abholung) oder nutze die Serveradresse unten. Für den Entwurf brauchst du weder Konto noch API-Schlüssel.
 2. Füge deine Karte als Text ein. Wenn dein Assistent PDFs oder Fotos lesen kann, kannst du auch eine Datei anhängen. Prüfe Gerichte, Größen, Extras und Preise. Erst mit deiner Zustimmung soll der Assistent die Daten übertragen.
@@ -54,7 +62,9 @@ Ergänze nur den Eintrag für GastroSprint und behalte andere Server bei. Wähle
 
 ## Für KI-Agenten
 
-Das Werkzeug `prepare_restaurant_shop` erwartet strukturierte Angaben. Die [Beispieldaten](examples/arguments.json) zeigen den Aufbau. Größen haben einen vollständigen Preis, Extras einen Aufpreis. Alle Beträge stehen in Eurocent.
+Prüfe mit `tools/list`, ob `preview_international_menu` angeboten wird. Ergänze bei älteren Client-Konfigurationen die Liste der erlaubten Werkzeuge und verbinde GastroSprint erneut. Übermittle nach Zustimmung Land, Währung, Speisekarte und öffentliche Betriebsdaten. Nutze Hundertstel der bestätigten Währung, ein leeres Feld für eine unbekannte Region und eine leere Liste für Lieferzonen. Es findet keine Umrechnung statt.
+
+Für Deutschland erwartet `prepare_restaurant_shop` strukturierte Angaben. Die [Beispieldaten](examples/arguments.json) zeigen den Aufbau. Größen haben einen vollständigen Preis, Extras einen Aufpreis. Alle Beträge stehen in Eurocent.
 
 Kopiere bei Bedarf den Ordner [gastrosprint-menu](skills/gastrosprint-menu/SKILL.md) in ein vertrauenswürdiges Projekt. Codex und Gemini CLI nutzen `.agents/skills/`, Claude Code nutzt `.claude/skills/`. Die Serververbindung richtest du zusätzlich ein.
 
