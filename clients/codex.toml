@@ -1,0 +1,3 @@
+[mcp_servers.gastrosprint]
+url = "https://app.gastrosprint.de/api/mcp"
+enabled_tools = ["prepare_restaurant_shop"]

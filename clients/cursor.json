@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "gastrosprint": {
+      "url": "https://app.gastrosprint.de/api/mcp"
+    }
+  }
+}

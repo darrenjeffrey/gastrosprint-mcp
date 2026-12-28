@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "gastrosprint": {
+      "httpUrl": "https://app.gastrosprint.de/api/mcp",
+      "includeTools": [
+        "prepare_restaurant_shop"
+      ]
+    }
+  }
+}

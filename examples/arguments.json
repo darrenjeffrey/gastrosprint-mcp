@@ -1,0 +1,40 @@
+{
+  "menu": {
+    "restaurant": "Café Morgenrot",
+    "notes": "",
+    "items": [
+      {
+        "category": "Kaffee",
+        "name": "Cappuccino",
+        "description": "",
+        "priceCents": 320,
+        "variants": [
+          { "name": "Klein", "priceCents": 320 },
+          { "name": "Groß", "priceCents": 420 }
+        ],
+        "extras": [{ "name": "Haferdrink", "priceCents": 50 }],
+        "review": ""
+      },
+      {
+        "category": "Kuchen",
+        "name": "Apfelkuchen",
+        "description": "Pro Stück",
+        "priceCents": 380,
+        "variants": [],
+        "extras": [],
+        "review": ""
+      }
+    ]
+  },
+  "profile": {
+    "street": "",
+    "houseNumber": "",
+    "postalCode": "",
+    "city": "Köln",
+    "phone": "",
+    "pickupMin": 0,
+    "pickupMax": 0,
+    "hours": [],
+    "zones": []
+  }
+}

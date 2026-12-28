@@ -1,0 +1,26 @@
+# Distribution files only. Explicitly review any additional paths.
+*
+!/clients/
+!/skills/
+!/skills/gastrosprint-menu/
+!/examples/
+!/media/
+!/.gitignore
+!/README.md
+!/README.de.md
+!/SECURITY.md
+!/server.json
+!/clients/claude-code.json
+!/clients/codex.toml
+!/clients/copilot.json
+!/clients/cursor.json
+!/clients/gemini-cli.json
+!/clients/vscode.json
+!/clients/install-links.json
+!/clients/endpoint.txt
+!/clients/install.html
+!/skills/gastrosprint-menu/SKILL.md
+!/examples/menu.md
+!/examples/arguments.json
+!/media/walkthrough.mp4
+!/media/preview.png
