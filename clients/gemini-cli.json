@@ -3,7 +3,8 @@
     "gastrosprint": {
       "httpUrl": "https://app.gastrosprint.de/api/mcp",
       "includeTools": [
-        "prepare_restaurant_shop"
+        "prepare_restaurant_shop",
+        "preview_international_menu"
       ]
     }
   }
