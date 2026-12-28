@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "de.gastrosprint/restaurant-shop",
+  "title": "GastroSprint",
+  "description": "Draft a pickup shop in Germany. GastroSprint Seller is required for order acceptance and printing.",
+  "version": "1.4.0",
+  "websiteUrl": "https://gastrosprint.de/en/pricing/#abholung",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.gastrosprint.de/api/mcp"
+    }
+  ]
+}

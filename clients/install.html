@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>GastroSprint MCP · Connect / Verbinden</title>
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;color:#171923;background:#f6f5f2;font:1rem/1.5 system-ui,sans-serif}
+    main{width:min(42rem,92%);margin:7vh auto;padding:clamp(1.2rem,4vw,3rem);background:white;border-radius:22px}
+    header{font-size:1.25rem;font-weight:800;letter-spacing:-.04em}
+    header span{color:#bc1744}
+    h1{font-size:clamp(1.55rem,4vw,2.1rem);letter-spacing:-.035em;line-height:1.15}
+    code{display:block;padding:1rem;background:#f6f5f2;border-radius:10px;overflow-wrap:anywhere;user-select:all}
+    nav{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.5rem 0}
+    a{color:#a41640;text-underline-offset:.2em}
+    nav a{flex:auto;min-width:10rem;padding:.8rem;border-radius:10px;text-align:center;background:#b91846;color:white;text-decoration:none}
+    nav a:hover{background:#891538}a:focus-visible{outline:3px solid #185c7d;outline-offset:4px}
+    footer{border-top:1px solid #dedde2;margin-top:1.6rem;padding-top:1rem}
+  </style>
+</head>
+<body>
+  <main>
+    <header>GastroSprint <span>MCP</span></header>
+    <h1>Connect your editor<br><span lang="de">Editor verbinden</span></h1>
+    <p>Choose your installed editor. Confirm the address in the app before adding GastroSprint.</p>
+    <p lang="de">Wähle deinen installierten Editor und prüfe vor dem Hinzufügen die Adresse in der App.</p>
+    <code>https://app.gastrosprint.de/api/mcp</code>
+    <nav aria-label="Editors">
+      <a href="cursor://anysphere.cursor-deeplink/mcp/install?name=gastrosprint&amp;config=eyJ1cmwiOiJodHRwczovL2FwcC5nYXN0cm9zcHJpbnQuZGUvYXBpL21jcCJ9">Cursor ↗</a>
+      <a href="vscode:mcp/install?%7B%22name%22%3A%22gastrosprint%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapp.gastrosprint.de%2Fapi%2Fmcp%22%7D">VS Code ↗</a>
+    </nav>
+    <p>Streamable HTTP · No sign-in / <span lang="de">Ohne Anmeldung</span></p>
+    <footer>
+      <a href="https://gastrosprint.de/en/pricing/#abholung">Other assistants</a> ·
+      <a lang="de" href="https://gastrosprint.de/preise/#abholung">Weitere Assistenten</a>
+    </footer>
+  </main>
+</body>
+</html>
